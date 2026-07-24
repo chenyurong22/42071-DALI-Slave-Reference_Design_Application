@@ -1,0 +1,17 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "DALI_SLAVE", "DALI_SLAVE\DALI_SLAVE.cproj", "{36031D8B-8BC0-4689-B2A9-4C2BA0279EC4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		default|AVR = default|AVR
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36031D8B-8BC0-4689-B2A9-4C2BA0279EC4}.default|AVR.ActiveCfg = default|AVR
+		{36031D8B-8BC0-4689-B2A9-4C2BA0279EC4}.default|AVR.Build.0 = default|AVR
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

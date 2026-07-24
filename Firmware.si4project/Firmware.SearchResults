@@ -1,0 +1,5 @@
+---- REFERENCE_SYSTEM_POWER Matches (4 in 2 files) ----
+dali_cmd_process_normal in dali_cmd.c (Firmware\DALI_SLAVE\src\common\services\dali_slave\dali_command) : 	if ((slave_info->rec_data >= REFERENCE_SYSTEM_POWER) &&
+dali_cmd_process_extended_application in dali_cmd.c (Firmware\DALI_SLAVE\src\common\services\dali_slave\dali_command) : 	if ((slave_info->rec_data >= REFERENCE_SYSTEM_POWER) &&
+dali_cmd_process_extended_application in dali_cmd.c (Firmware\DALI_SLAVE\src\common\services\dali_slave\dali_command) : 	case REFERENCE_SYSTEM_POWER:
+dali_cmd.h (Firmware\DALI_SLAVE\src\common\services\dali_slave\dali_command) line 221 : #define REFERENCE_SYSTEM_POWER                224
